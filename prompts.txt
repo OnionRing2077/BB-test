@@ -1,0 +1,54 @@
+Header Section:
+
+Logo on the left (simple text logo "BB Business" in pastel pink and gray).
+
+Navigation menu on the right: Home, About, Services, Blog, Pages, Contact.
+
+A highlighted button on the far right: “Free Consultation” (rounded, pastel pink background, white text).
+
+Hero Section:
+
+A large headline:
+"We create products that make people’s lives easier & better."
+
+Subtext: small line above headline: "We Are Expert Team"
+
+A call-to-action link: “How it works?” and “Start Now” in pastel pink underline.
+
+On the right: an image of a diverse team working together (business teamwork photo).
+
+Services Section (3 cards):
+
+Each card has an icon on top, title, and short description.
+
+Card 1: “Social Marketing”
+
+Card 2: “Business Ideas”
+
+Card 3: “Development”
+
+Use soft shadows, rounded corners, and hover effects (slight lift, pastel pink highlight).
+
+Color Theme:
+
+Primary: Pastel Pink (#F8BBD0 or similar).
+
+Secondary: White background with soft gray (#F5F5F5).
+
+Accent: Light Mint Green (#A5D6A7) for icons or hover states.
+
+Fonts: Modern sans-serif (e.g., Poppins or Lato).
+
+Footer Section:
+
+Simple footer with links: About | Services | Privacy Policy | Contact.
+
+Social media icons (Instagram, LinkedIn, Twitter) in pastel pink.
+
+Style Guide:
+
+Rounded buttons with pastel gradients.
+
+Use subtle animations (fade-in, hover effects).
+
+Maintain plenty of white space for a modern look.
